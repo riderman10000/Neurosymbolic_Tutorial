@@ -27,9 +27,9 @@ Specifically:
 
 ## Asking for Help
 
-Feel free to reach out to Atharva Sehgal. You can reach out to me in three ways:
-1. Via email: Reach out at `atharvas@utexas.edu`.
-2. Via Github Issues: Open a GitHub Issue [here](https://github.com/neurosymbolic-learning/Neurosymbolic_Tutorial/issues/new) briefly describing the issue and we can try to debug the problem together!
+Feel free to reach out to Atharva Sehgal for coding help! I'm available via:
+1. Email: Reach out at `atharvas@utexas.edu`.
+2. Github Issues: Open a GitHub Issue [here](https://github.com/neurosymbolic-learning/Neurosymbolic_Tutorial/issues/new) briefly describing the issue and we can try to debug the problem together!
 
 ## [Notebook 1](neurosymbolic_notebook1.ipynb)
 
