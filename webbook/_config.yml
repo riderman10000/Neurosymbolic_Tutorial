@@ -1,7 +1,7 @@
 # Book settings
 # Learn more at https://jupyterbook.org/customize/config.html
 
-title: Neurosymbolic Programming Tutorial (POPL 2023)
+title: Neurosymbolic Programming Tutorial (ICSE 2023)
 author: Neurosymbolic Team (neurosymbolic.org)
 
 # Force re-execution of notebooks on each build.
@@ -12,7 +12,7 @@ execute:
 # Information about where the book exists on the web
 repository:
   url: https://github.com/neurosymbolic-learning/Neurosymbolic_Tutorial  # Online location of your book
-  branch: popl23  # Which branch of the repository should be used when creating links (optional)
+  branch: icse24  # Which branch of the repository should be used when creating links (optional)
 
 # Add GitHub buttons to your book
 # See https://jupyterbook.org/customize/config.html#add-a-link-to-your-repository
