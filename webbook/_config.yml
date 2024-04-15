@@ -1,7 +1,7 @@
 # Book settings
 # Learn more at https://jupyterbook.org/customize/config.html
 
-title: Neurosymbolic Programming Tutorial (ICSE 2023)
+title: Neurosymbolic Programming Tutorial (ICSE 2024)
 author: Neurosymbolic Team (neurosymbolic.org)
 
 # Force re-execution of notebooks on each build.
