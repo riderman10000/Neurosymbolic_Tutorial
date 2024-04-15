@@ -8,7 +8,7 @@
 all: webbook
 
 transfer: webbook
-	cp -r webbook/* ../popl23tutorial	
+	ghp-import -n -p -f webbook/_build/html
 
 webbook: webbook/neurosymbolic_notebook1.ipynb webbook/neurosymbolic_notebook2.ipynb webbook/neurosymbolic_notebook3.ipynb webbook/README.md
 	jupyter-book build webbook
