@@ -18,7 +18,7 @@ import numpy as np
 import copy
 import time
 
-from dsl import StartFunction, ITE, HeuristicNeuralFunction, LibraryFunction,                 ListToListModule, ListToAtomModule, OrFunction, AndFunction
+from .dsl import StartFunction, ITE, HeuristicNeuralFunction, LibraryFunction,                 ListToListModule, ListToAtomModule, OrFunction, AndFunction
 from collections.abc import Iterable
 
 

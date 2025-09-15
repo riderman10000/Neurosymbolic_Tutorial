@@ -3,8 +3,8 @@ This module contains code to compile and execute a subset of the DSL in `dsl.py`
 """
 import torch
 import torch.nn.functional as F
-from dsl import *
-from near import init_optimizer
+from .dsl import *
+from .near import init_optimizer
 import pyparsing as pp
 import pytorch_lightning as pl
 from sklearn.metrics import f1_score
